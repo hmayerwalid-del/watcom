@@ -1,0 +1,19 @@
+﻿ClientID;Nom;Prénom;DateNaissance;Email;Téléphone
+1;Dupont;Sami;1985-04-12;sami.dupont@example.com;21111111
+2;Omar;Youssef;1990-07-23;youssef.omar@example.com;22222222
+3;Ben Ali;Nader;1980-02-22;nader@example.com;23333333
+4;Yahya;Mohamed;1992-11-05;mohamed.yahya@example.com;21546587
+5;Dahmani;Faten;1988-06-30;faten@example.com;24444444
+6;Trabelsi;Mariem;1985-03-10;mariem.trabelsi@example.com;25555555
+7;Jlassi;Mohamed;1988-11-25;m.jlassi@example.com;26666666
+8;Gharbi;Sarra;1995-01-18;sarra.gharbi@example.com;27777777
+9;Mejri;Hatem;1979-09-02;hatem.mejri@example.com;28888888
+10;Kefi;Sami;1993-05-14;sami.kefi@example.com;29999999
+11;Hamdi;Nour;2000-12-01;nour.hamdi@example.com;20123456
+12;Bouzid;Karim;1987-08-27;karim.bouzid@example.com;
+13;Chaabane;Imen;1991-04-09;imen.chaabane@example.com;50123456
+14;Ayari;Hedi;1983-10-16;hedi.ayari@example.com;51234567
+15;Sassi;Amel;1996-02-28;amel.sassi@example.com;52345678
+16;Mansouri;Wassim;1989-06-06;wassim.mansouri@example.com;53456789
+17;Zouari;Rania;1994-03-21;;
+18;Belhaj;Slim;1982-07-07;slim.belhaj@example.com;55678901

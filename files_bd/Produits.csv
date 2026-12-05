@@ -1,0 +1,17 @@
+﻿ProduitID;NomProduit;Catégorie;Prix;QtéStock
+1;Ordinateur;Électronique;1200;15
+2;Smartphone;Électronique;800;30
+3;Casque;Électronique;150;40
+4;Clavier Mécanique;Accessoires;90;25
+5;Webcam HD;Électronique;250;12
+6;"Écran 27""";Électronique;700;10
+7;Imprimante;Électronique;450;8
+8;Tablette;Électronique;600;14
+9;Souris Gamer;Accessoires;40;
+10;Support Téléphone;Accessoires;20;
+11;Clé USB 64 Go;Accessoires;25;120
+12;Disque Dur Externe;Électronique;180;22
+13;Bureau bois;Meubles;450;5
+14;Étagère;Meubles;180;9
+15;Chaise ergonomique;Meubles;320;7
+16;Câble HDMI;Accessoires;15;200
